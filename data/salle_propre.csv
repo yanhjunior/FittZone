@@ -1,0 +1,15 @@
+salle,ville,surface_m2,ouverte_depuis_mois,nb_coachs,parking
+S01,créteil,2276,54,11,oui
+S02,paris 11,2336,64,4,oui
+S03,asnières,1160,114,11,non
+S04,levallois,2059,65,11,oui
+S05,vincennes,1617,112,11,oui
+S06,rueil,1707,9,6,oui
+S07,paris 15,1117,92,3,non
+S08,issy,1773,81,11,non
+S09,montreuil,2083,108,4,oui
+S10,boulogne,692,110,12,oui
+S11,clichy,1964,36,3,oui
+S12,saint-denis,856,43,12,non
+S13,ivry,729,107,9,non
+S14,nanterre,2350,76,5,non
